@@ -86,8 +86,10 @@ void ProchitatZametku()
 void UdalitZametku()
 {
     PokazatZametki();
-    if (zagalovok.Count == 0) return;
-
+    if (zagalovok.Count == 0)
+    {
+        return;
+    }
     Console.Write("Номер заметки для удаления: ");
     if (!int.TryParse(Console.ReadLine(), out int nomer) || nomer < 1 || nomer > zagalovok.Count)
     {
